@@ -1,0 +1,36 @@
+## Build outputs
+bin/
+obj/
+
+## SQLite database files — never commit live data
+*.db
+*.db-shm
+*.db-wal
+
+## User secrets and local config overrides
+appsettings.Development.json
+appsettings.local.json
+secrets.json
+
+## .NET user secrets store
+**/Properties/launchSettings.json
+
+## IDE
+.vs/
+.vscode/
+*.user
+*.suo
+
+## OS
+.DS_Store
+Thumbs.db
+
+## Coverage reports
+coverage/
+TestResults/
+*.trx
+*.opencover.xml
+
+## NuGet
+*.nupkg
+.nuget/
